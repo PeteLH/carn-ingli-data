@@ -87,7 +87,9 @@
    "level": "walker",
    "made": 1796739830077,
    "by": "cdb06ecce5",
-   "status": "waiting"
+   "status": "used",
+   "uid": "6a389be19d",
+   "used": 1796761603728
   },
   {
    "id": "fecc402e8fbf5ff59ef2f000",
