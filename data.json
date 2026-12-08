@@ -2831,6 +2831,17 @@
    }
   }
  },
- "challenges": [],
+ "challenges": [
+  {
+   "id": "P224MQT_rCg",
+   "y": 2026,
+   "by": "cdb06ecce5",
+   "to": "6c6168c7b7",
+   "text": "Make shots of baby Guinness at the top!",
+   "pints": 1,
+   "at": 1796762889203,
+   "acc": []
+  }
+ ],
  "inks": {}
 }
