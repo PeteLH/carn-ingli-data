@@ -10,6 +10,11 @@
    "name": "Matthew",
    "level": "walker",
    "since": 1796389098433
+  },
+  "aa20fd97c1": {
+   "name": "Tevs",
+   "level": "walker",
+   "since": 1796732642076
   }
  },
  "rsvp": {
@@ -963,5 +968,6 @@
     "s": 1.26
    }
   }
- }
+ },
+ "challenges": []
 }
